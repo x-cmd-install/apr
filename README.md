@@ -14,14 +14,14 @@ x install apr
 
 ## Code insight
 
-Total: **123,164** lines of code across **511** files in the top 5 languages.
+Total: **123,700** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 100,830 | 16,206 | 19,843 | 346 |
-| CHeader | 9,332 | 17,562 | 3,108 | 134 |
+| C | 101,214 | 16,309 | 19,915 | 346 |
+| CHeader | 9,439 | 17,621 | 3,124 | 134 |
 | M4 | 4,083 | 1,223 | 342 | 16 |
-| Autoconf | 3,617 | 1,021 | 671 | 13 |
+| Autoconf | 3,662 | 1,047 | 676 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9652
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9660
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 27 |
-| last60d | 2026-09-29 | 0 | 0 | 2 | 0 | 0 | 31 |
-| 90d | 2026-08-30 | 0 | 0 | 2 | 0 | 0 | 31 |
-| last180d | 2026-06-01 | 0 | 0 | 2 | 0 | 0 | 64 |
-| 360d | 2025-12-03 | 0 | 0 | 3 | 0 | 0 | 95 |
-| last720d | 2024-12-08 | 0 | 0 | 5 | 0 | 0 | 174 |
+| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 0 | 0 | 5 | 0 | 0 | 182 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:50:54Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:15Z._
