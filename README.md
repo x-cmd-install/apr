@@ -14,13 +14,13 @@ x install apr
 
 ## Code insight
 
-Total: **124,590** lines of code across **511** files in the top 5 languages.
+Total: **124,743** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 102,084 | 16,411 | 20,125 | 346 |
-| CHeader | 9,441 | 17,628 | 3,126 | 134 |
-| M4 | 4,083 | 1,223 | 342 | 16 |
+| C | 102,110 | 16,420 | 20,126 | 346 |
+| CHeader | 9,440 | 17,628 | 3,126 | 134 |
+| M4 | 4,091 | 1,223 | 342 | 16 |
 | Autoconf | 3,680 | 1,050 | 678 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 539 · **Forks**: 227 · **Open issues**: 0 · **Contributors**: 33
+- **Stars**: 539 · **Forks**: 228 · **Open issues**: 0 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9673
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 42 |
-| last60d | 2026-10-02 | 0 | 0 | 3 | 0 | 0 | 52 |
-| 90d | 2026-09-02 | 0 | 0 | 3 | 0 | 0 | 52 |
-| last180d | 2026-06-04 | 0 | 0 | 3 | 0 | 0 | 85 |
-| 360d | 2025-12-06 | 0 | 0 | 4 | 0 | 0 | 116 |
-| last720d | 2024-12-11 | 0 | 0 | 6 | 0 | 0 | 195 |
+| 30d | 2026-11-02 | 0 | 0 | 4 | 0 | 0 | 49 |
+| last60d | 2026-10-03 | 0 | 0 | 5 | 0 | 0 | 59 |
+| 90d | 2026-09-03 | 0 | 0 | 5 | 0 | 0 | 59 |
+| last180d | 2026-06-05 | 0 | 0 | 5 | 0 | 0 | 92 |
+| 360d | 2025-12-07 | 0 | 0 | 6 | 0 | 0 | 123 |
+| last720d | 2024-12-12 | 0 | 0 | 8 | 0 | 0 | 202 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:42:12Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:52:35Z._
