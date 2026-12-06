@@ -14,11 +14,11 @@ x install apr
 
 ## Code insight
 
-Total: **130,041** lines of code across **514** files in the top 5 languages.
+Total: **130,073** lines of code across **514** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 107,096 | 17,460 | 20,723 | 347 |
+| C | 107,128 | 17,465 | 20,728 | 347 |
 | CHeader | 9,751 | 17,862 | 3,173 | 136 |
 | M4 | 4,091 | 1,223 | 342 | 16 |
 | Autoconf | 3,680 | 1,050 | 678 | 13 |
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9724
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9726
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 5 | 0 | 0 | 93 |
-| last60d | 2026-10-06 | 0 | 0 | 6 | 0 | 0 | 103 |
-| 90d | 2026-09-06 | 0 | 0 | 6 | 0 | 0 | 103 |
-| last180d | 2026-06-08 | 0 | 0 | 6 | 0 | 0 | 136 |
-| 360d | 2025-12-10 | 0 | 0 | 7 | 0 | 0 | 167 |
-| last720d | 2024-12-15 | 0 | 0 | 9 | 0 | 0 | 246 |
+| 30d | 2026-11-06 | 0 | 0 | 5 | 0 | 0 | 94 |
+| last60d | 2026-10-07 | 0 | 0 | 6 | 0 | 0 | 105 |
+| 90d | 2026-09-07 | 0 | 0 | 6 | 0 | 0 | 105 |
+| last180d | 2026-06-09 | 0 | 0 | 6 | 0 | 0 | 130 |
+| 360d | 2025-12-11 | 0 | 0 | 7 | 0 | 0 | 168 |
+| last720d | 2024-12-16 | 0 | 0 | 9 | 0 | 0 | 248 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:46:07Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:08:39Z._
