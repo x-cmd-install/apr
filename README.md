@@ -14,12 +14,12 @@ x install apr
 
 ## Code insight
 
-Total: **130,216** lines of code across **514** files in the top 5 languages.
+Total: **130,359** lines of code across **514** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 107,257 | 17,554 | 20,740 | 347 |
-| CHeader | 9,752 | 17,922 | 3,173 | 136 |
+| C | 107,395 | 17,592 | 20,758 | 347 |
+| CHeader | 9,753 | 17,929 | 3,173 | 136 |
 | M4 | 4,091 | 1,223 | 342 | 16 |
 | Autoconf | 3,680 | 1,050 | 678 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
@@ -45,18 +45,37 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9748
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9761
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 5 | 0 | 0 | 116 |
-| last60d | 2026-10-09 | 0 | 0 | 6 | 0 | 0 | 127 |
-| 90d | 2026-09-09 | 0 | 0 | 6 | 0 | 0 | 127 |
-| last180d | 2026-06-11 | 0 | 0 | 6 | 0 | 0 | 152 |
-| 360d | 2025-12-13 | 0 | 0 | 7 | 0 | 0 | 190 |
-| last720d | 2024-12-18 | 0 | 0 | 9 | 0 | 0 | 270 |
+| 30d | 2026-11-09 | 0 | 0 | 5 | 0 | 0 | 129 |
+| last60d | 2026-10-10 | 0 | 0 | 6 | 0 | 0 | 140 |
+| 90d | 2026-09-10 | 0 | 0 | 6 | 0 | 0 | 140 |
+| last180d | 2026-06-12 | 0 | 0 | 6 | 0 | 0 | 165 |
+| 360d | 2025-12-14 | 0 | 0 | 7 | 0 | 0 | 203 |
+| last720d | 2024-12-19 | 0 | 0 | 9 | 0 | 0 | 283 |
+
+## Distribution status
+
+Reported by **247** distros on [repology.org](https://repology.org/project/apr). **83** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.7.6` | ✅ latest |
+| Debian 14 | `1.7.6` | ✅ latest |
+| Debian 13 | `1.7.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.7.6` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.7.2` | ⚠️ outdated |
+| Arch | `1.7.6` | ✅ latest |
+| Homebrew | `1.7.6` | ✅ latest |
+| Fedora rawhide | `1.7.6` | ✅ latest |
+| Nix unstable | `1.7.6` | ✅ latest |
+| Void | `1.7.6` | ✅ latest |
+| Alpine edge | `1.7.6` | ✅ latest |
+| openSUSE Tumbleweed | `1.7.6` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +86,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:39:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:06Z._
