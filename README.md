@@ -14,12 +14,12 @@ x install apr
 
 ## Code insight
 
-Total: **130,538** lines of code across **514** files in the top 5 languages.
+Total: **130,540** lines of code across **514** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 107,588 | 17,665 | 20,787 | 347 |
-| CHeader | 9,753 | 17,948 | 3,173 | 136 |
+| C | 107,590 | 17,665 | 20,787 | 347 |
+| CHeader | 9,753 | 17,982 | 3,173 | 136 |
 | M4 | 4,091 | 1,223 | 342 | 16 |
 | Autoconf | 3,666 | 1,050 | 676 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
@@ -45,37 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9774
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 4 | 0 | 0 | 142 |
-| last60d | 2026-10-13 | 0 | 0 | 5 | 0 | 0 | 153 |
-| 90d | 2026-09-13 | 0 | 0 | 5 | 0 | 0 | 153 |
-| last180d | 2026-06-15 | 0 | 0 | 5 | 0 | 0 | 178 |
-| 360d | 2025-12-17 | 0 | 0 | 6 | 0 | 0 | 216 |
-| last720d | 2024-12-22 | 0 | 0 | 8 | 0 | 0 | 296 |
-
-## Distribution status
-
-Reported by **247** distros on [repology.org](https://repology.org/project/apr). **83** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.7.6` | ✅ latest |
-| Debian 14 | `1.7.6` | ✅ latest |
-| Debian 13 | `1.7.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.7.6` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.7.2` | ⚠️ outdated |
-| Arch | `1.7.6` | ✅ latest |
-| Homebrew | `1.7.6` | ✅ latest |
-| Fedora rawhide | `1.7.6` | ✅ latest |
-| Nix unstable | `1.7.6` | ✅ latest |
-| Void | `1.7.6` | ✅ latest |
-| Alpine edge | `1.7.6` | ✅ latest |
-| openSUSE Tumbleweed | `1.7.6` | ✅ latest |
+| 30d | 2026-11-13 | 0 | 0 | 4 | 0 | 0 | 140 |
+| last60d | 2026-10-14 | 0 | 0 | 5 | 0 | 0 | 156 |
+| 90d | 2026-09-14 | 0 | 0 | 5 | 0 | 0 | 156 |
+| last180d | 2026-06-16 | 0 | 0 | 5 | 0 | 0 | 176 |
+| 360d | 2025-12-18 | 0 | 0 | 6 | 0 | 0 | 219 |
+| last720d | 2024-12-23 | 0 | 0 | 8 | 0 | 0 | 299 |
 
 ## Improve this data
 
@@ -86,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:16:32Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:04:52Z._
