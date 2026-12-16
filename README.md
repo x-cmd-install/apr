@@ -14,14 +14,14 @@ x install apr
 
 ## Code insight
 
-Total: **126,972** lines of code across **465** files in the top 5 languages.
+Total: **127,009** lines of code across **465** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 104,395 | 17,143 | 19,674 | 305 |
-| CHeader | 9,534 | 17,947 | 3,124 | 129 |
-| M4 | 4,090 | 1,227 | 343 | 16 |
-| Autoconf | 3,623 | 1,044 | 676 | 13 |
+| CHeader | 9,516 | 17,944 | 3,120 | 129 |
+| M4 | 4,110 | 1,236 | 344 | 16 |
+| Autoconf | 3,643 | 1,066 | 678 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 540 · **Forks**: 229 · **Open issues**: 0 · **Contributors**: 34
+- **Stars**: 541 · **Forks**: 230 · **Open issues**: 0 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9803
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9806
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 3 | 0 | 0 | 166 |
-| last60d | 2026-10-16 | 0 | 0 | 5 | 0 | 0 | 182 |
-| 90d | 2026-09-16 | 0 | 0 | 5 | 0 | 0 | 182 |
-| last180d | 2026-06-18 | 0 | 0 | 5 | 0 | 0 | 202 |
-| 360d | 2025-12-20 | 0 | 0 | 6 | 0 | 0 | 245 |
-| last720d | 2024-12-25 | 0 | 0 | 8 | 0 | 0 | 325 |
+| 30d | 2026-11-16 | 0 | 0 | 4 | 0 | 0 | 169 |
+| last60d | 2026-10-17 | 0 | 0 | 6 | 0 | 0 | 185 |
+| 90d | 2026-09-17 | 0 | 0 | 6 | 0 | 0 | 185 |
+| last180d | 2026-06-19 | 0 | 0 | 6 | 0 | 0 | 205 |
+| 360d | 2025-12-21 | 0 | 0 | 7 | 0 | 0 | 248 |
+| last720d | 2024-12-26 | 0 | 0 | 9 | 0 | 0 | 328 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:51:24Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:52:47Z._
