@@ -14,14 +14,14 @@ x install apr
 
 ## Code insight
 
-Total: **127,040** lines of code across **465** files in the top 5 languages.
+Total: **127,791** lines of code across **464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 104,426 | 17,149 | 19,679 | 305 |
-| CHeader | 9,516 | 17,944 | 3,120 | 129 |
+| C | 105,165 | 17,223 | 19,765 | 305 |
+| CHeader | 9,530 | 17,969 | 3,118 | 128 |
 | M4 | 4,110 | 1,236 | 344 | 16 |
-| Autoconf | 3,643 | 1,066 | 678 | 13 |
+| Autoconf | 3,646 | 1,066 | 678 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9808
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 24 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 3 | 0 | 0 | 171 |
-| last60d | 2026-10-18 | 0 | 0 | 5 | 0 | 0 | 187 |
-| 90d | 2026-09-18 | 0 | 0 | 5 | 0 | 0 | 187 |
-| last180d | 2026-06-20 | 0 | 0 | 5 | 0 | 0 | 207 |
-| 360d | 2025-12-22 | 0 | 0 | 6 | 0 | 0 | 250 |
-| last720d | 2024-12-27 | 0 | 0 | 8 | 0 | 0 | 330 |
+| 30d | 2026-11-18 | 0 | 0 | 5 | 0 | 0 | 192 |
+| last60d | 2026-10-19 | 0 | 0 | 7 | 0 | 0 | 208 |
+| 90d | 2026-09-19 | 0 | 0 | 7 | 0 | 0 | 208 |
+| last180d | 2026-06-21 | 0 | 0 | 7 | 0 | 0 | 228 |
+| 360d | 2025-12-23 | 0 | 0 | 8 | 0 | 0 | 271 |
+| last720d | 2024-12-28 | 0 | 0 | 10 | 0 | 0 | 351 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:22:26Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:58:33Z._
