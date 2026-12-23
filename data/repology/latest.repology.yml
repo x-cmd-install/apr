@@ -1,5 +1,87 @@
-- repo: crux_37
-  subrepo: opt
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: apr
+  binnames:
+    - libapr1-dev
+    - libapr1t64
+  visiblename: apr
+  version: 1.7.5
+  origversion: 1.7.5-1
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+  categories:
+    - libdevel
+- repo: raspbian_stable
+  subrepo: main
+  srcname: apr
+  binnames:
+    - libapr1t64
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.5
+  origversion: 1.7.5-1
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+  categories:
+    - libs
+- repo: raspbian_testing
+  subrepo: main
+  srcname: apr
+  binnames:
+    - libapr1t64
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.6
+  origversion: 1.7.6-3
+  status: newest
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+  categories:
+    - libs
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: apr
+  binnames:
+    - libapr1t64
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.5
+  origversion: 1.7.5-1+apertis0
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: apr
+  binnames:
+    - libapr1t64
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.5
+  origversion: 1.7.5-1+apertis0
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+- repo: openbsd
+  srcname: devel/apr
+  binname: apr
+  visiblename: devel/apr
+  version: 1.7.6
+  origversion: null
+  status: newest
+  summary: Apache Portable Runtime
+  maintainers:
+    - stsp@openbsd.org
+  categories:
+    - devel
+- repo: nix_stable_24_11
   srcname: apr
   visiblename: apr
   version: 1.7.5
@@ -7,30 +89,20 @@
   status: outdated
   summary: Apache Portable Runtime library
   maintainers:
-    - jue@crux.nu
-- repo: crux_38
-  subrepo: opt
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
   srcname: apr
   visiblename: apr
-  version: 1.7.6
+  version: 1.7.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Apache Portable Runtime library
   maintainers:
-    - jue@crux.nu
-- repo: conancenter
-  srcname: apr
-  visiblename: apr
-  version: 1.7.6
-  origversion: null
-  status: newest
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.3
-  origversion: 1.3.3-1
-  status: legacy
-  vulnerable: true
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_18
   subrepo: main
   srcname: apr
@@ -311,32 +383,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - libs
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: apr
-  binnames:
-    - libapr1t64
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.5
-  origversion: 1.7.5-1+apertis0
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: apr
-  binnames:
-    - libapr1t64
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.5
-  origversion: 1.7.5-1+apertis0
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
 - repo: arch
   subrepo: extra
   srcname: apr
@@ -470,6 +516,32 @@
   summary: The mission of the Apache Portable Runtime (APR) project is to create and maintain software libraries that provide a predictable and consistent interface to underlying platform-specific implementations.  APR is the base portability library.
   licenses:
     - Apache-2.0
+- repo: conancenter
+  srcname: apr
+  visiblename: apr
+  version: 1.7.6
+  origversion: null
+  status: newest
+- repo: crux_37
+  subrepo: opt
+  srcname: apr
+  visiblename: apr
+  version: 1.7.5
+  origversion: null
+  status: outdated
+  summary: Apache Portable Runtime library
+  maintainers:
+    - jue@crux.nu
+- repo: crux_38
+  subrepo: opt
+  srcname: apr
+  visiblename: apr
+  version: 1.7.6
+  origversion: null
+  status: newest
+  summary: Apache Portable Runtime library
+  maintainers:
+    - jue@crux.nu
 - repo: debian_13
   subrepo: trixie/main
   srcname: apr
@@ -574,18 +646,6 @@
     - Apache-2.0 AND (BSD-4-Clause-UC AND ISC AND Zlib AND Caldera-no-preamble)
   categories:
     - Unspecified
-- repo: openbsd
-  srcname: devel/apr
-  binname: apr
-  visiblename: devel/apr
-  version: 1.7.6
-  origversion: null
-  status: newest
-  summary: Apache Portable Runtime
-  maintainers:
-    - stsp@openbsd.org
-  categories:
-    - devel
 - repo: fedora_42
   subrepo: release
   srcname: apr
@@ -701,6 +761,17 @@
     - Apache-2.0
   categories:
     - dev-libs
+- repo: nix_stable_24_05
+  srcname: apr
+  visiblename: apr
+  version: 1.7.5
+  origversion: null
+  status: outdated
+  summary: The Apache Portable Runtime library
+  maintainers:
+    - edolstra+nixpkgs@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: gnuguix
   srcname: apr
   binname: apr
@@ -709,21 +780,6 @@
   origversion: null
   status: newest
   summary: The Apache Portable Runtime Library
-- repo: mageia_10
-  subrepo: core/release
-  srcname: apr
-  binnames:
-    - lib64apr1_0
-    - lib64apr-devel
-  visiblename: apr
-  version: 1.7.6
-  origversion: 1:1.7.6-1.mga10
-  status: newest
-  summary: Apache Portable Runtime library
-  licenses:
-    - Apache License
-  categories:
-    - System/Libraries
 - repo: haikuports_master
   srcname: dev-libs/apr
   visiblename: dev-libs/apr
@@ -828,6 +884,33 @@
     - Apache-2
   categories:
     - devel
+- repo: mageia_10
+  subrepo: core/release
+  srcname: apr
+  binnames:
+    - lib64apr1_0
+    - lib64apr-devel
+  visiblename: apr
+  version: 1.7.6
+  origversion: 1:1.7.6-1.mga10
+  status: newest
+  summary: Apache Portable Runtime library
+  licenses:
+    - Apache License
+  categories:
+    - System/Libraries
+- repo: pkgsrc_current
+  srcname: devel/apr
+  binname: apr
+  visiblename: devel/apr
+  version: 1.7.6
+  origversion: null
+  status: newest
+  summary: Apache Portable Runtime
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: apr
@@ -899,19 +982,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: apr
-  binname: apr-devel
-  visiblename: apr-devel
-  version: 1.7.6
-  origversion: 1.7.6-3
-  status: newest
-  summary: Libapr headers and libraries
-  licenses:
-    - spdx:Apache-2.0
-  categories:
-    - development
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: apr
   binname: apr
   visiblename: apr
   version: 1.7.6
@@ -922,6 +992,19 @@
     - spdx:Apache-2.0
   categories:
     - libraries
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: apr
+  binname: apr-devel
+  visiblename: apr-devel
+  version: 1.7.6
+  origversion: 1.7.6-3
+  status: newest
+  summary: Libapr headers and libraries
+  licenses:
+    - spdx:Apache-2.0
+  categories:
+    - development
 - repo: msys2_ucrt64
   srcname: mingw-w64-apr
   binname: mingw-w64-ucrt-x86_64-apr
@@ -932,39 +1015,15 @@
   summary: The Apache Portable Runtime (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: nix_stable_24_05
+- repo: hpux_11_31
+  subrepo: hppa_32
   srcname: apr
+  binname: apr
   visiblename: apr
-  version: 1.7.5
+  version: 1.5.0
   origversion: null
-  status: outdated
-  summary: The Apache Portable Runtime library
-  maintainers:
-    - edolstra+nixpkgs@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: apr
-  visiblename: apr
-  version: 1.7.5
-  origversion: null
-  status: outdated
-  summary: Apache Portable Runtime library
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: apr
-  visiblename: apr
-  version: 1.7.5
-  origversion: null
-  status: outdated
-  summary: Apache Portable Runtime library
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
+  status: legacy
+  vulnerable: true
 - repo: nix_stable_25_11
   srcname: apr
   visiblename: apr
@@ -1009,6 +1068,12 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: pld
+  srcname: apr
+  visiblename: apr
+  version: 1.7.6
+  origversion: 1.7.6-2
+  status: newest
 - repo: openeuler_25_03
   srcname: apr
   binnames:
@@ -1037,15 +1102,6 @@
   summary: Apache Portable Runtime (APR) Shared Libraries
   categories:
     - Web Services/Application and Web Servers
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: apr
-  visiblename: apr
-  version: 1.7.6
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: openmamba
   subrepo: base
   srcname: libapr
@@ -1124,7 +1180,7 @@
     - apr-devel
   visiblename: apr
   version: 1.7.6
-  origversion: 1.7.6-2.2
+  origversion: 1.7.6-2.3
   status: newest
   summary: Apache Portable Runtime (APR) Library
   licenses:
@@ -1211,69 +1267,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_current
-  srcname: devel/apr
-  binname: apr
-  visiblename: devel/apr
-  version: 1.7.6
-  origversion: null
-  status: newest
-  summary: Apache Portable Runtime
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pld
-  srcname: apr
-  visiblename: apr
-  version: 1.7.6
-  origversion: 1.7.6-2
-  status: newest
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: apr
-  binnames:
-    - libapr1-dev
-    - libapr1t64
-  visiblename: apr
-  version: 1.7.5
-  origversion: 1.7.5-1
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libdevel
-- repo: raspbian_stable
-  subrepo: main
-  srcname: apr
-  binnames:
-    - libapr1t64
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.5
-  origversion: 1.7.5-1
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
-- repo: raspbian_testing
-  subrepo: main
-  srcname: apr
-  binnames:
-    - libapr1t64
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.6
-  origversion: 1.7.6-3
-  status: newest
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
 - repo: ravenports
   srcname: apr1
   binname: apr1
@@ -1316,6 +1309,15 @@
     - Apache-2.0
 - repo: slackware_current
   subrepo: slackware
+  binname: apr
+  visiblename: apr
+  version: 1.7.6
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
   binname: apr
   visiblename: apr
   version: 1.7.6
@@ -1368,11 +1370,11 @@
 - repo: spack
   srcname: apr
   visiblename: apr
-  version: 1.7.5
+  version: 1.7.6
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
-    - fallback-mnt-spack@repology
+    - robertexternbrink@spack
   licenses:
     - Apache-2.0
 - repo: stalix
@@ -1546,18 +1548,9 @@
   version: 1.7.6
   origversion: 1.7.6-1
   status: newest
-  summary: Supporting library for the Apache web server
+  summary: The Apache Portable Runtime
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q617014
-  visiblename: Apache Portable Runtime
-  version: 1.7.6
-  origversion: null
-  status: newest
-  summary: supporting library for the Apache web server
-  licenses:
-    - Apache License
 - repo: xrepo
   srcname: apr
   visiblename: apr
@@ -1576,241 +1569,21 @@
   summary: Mirror of Apache Portable Runtime
   licenses:
     - Apache-2.0
-- repo: aix_osp
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: apr
-  visiblename: apr
-  version: 1.4.2
-  origversion: 1.4.2-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.4.6
-  origversion: 1.4.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.4.6
-  origversion: 1.4.6-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.4.8
-  origversion: 1.4.8-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.5.2
-  origversion: 1.5.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.5.2
-  origversion: 1.5.2-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.6.2
-  origversion: 1.6.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.5.0
-  origversion: 1.5.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.5.1
-  origversion: 1.5.1-1
-  status: legacy
-  vulnerable: true
-- repo: conancenter
-  srcname: apr
-  visiblename: apr
-  version: 1.7.4
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.6.3
-  origversion: 1.6.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.6.5
-  origversion: 1.6.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  vulnerable: true
-- repo: gobolinux
-  srcname: APR
-  visiblename: APR
-  version: 1.5.2
-  origversion: null
-  status: outdated
-  summary: Apache Portable Runtime
-  licenses:
-    - Apache License
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.5.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: apr
+  binnames:
+    - libapr1
+    - libapr1-dev
   visiblename: apr
   version: 1.7.2
-  origversion: null
+  origversion: 1.7.2-3+deb12u1
   status: outdated
   maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: aixtoolbox
-  srcname: apr
-  visiblename: apr
-  version: 1.7.4
-  origversion: 1.7.4-1
-  status: outdated
-  summary: Apache Portable Runtime library
-  licenses:
-    - Apache Software License
+    - debian-apache@lists.debian.org
+    - sf@debian.org
   categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-9.amzn2
-  status: legacy
-  summary: Apache Portable Runtime library
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: apr
-  visiblename: apr
-  version: 1.7.2
-  origversion: 1.7.2-1.amzn2.0.1
-  status: outdated
-  summary: Apache Portable Runtime library
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: apr
-  visiblename: apr
-  version: 1.6.3
-  origversion: 1.6.3-12.el8
-  status: outdated
-  summary: Apache Portable Runtime library
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: apr
-  visiblename: apr
-  version: 1.7.2
-  origversion: 1.7.2-1.amzn2
-  status: outdated
-  summary: Apache Portable Runtime library
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - Unspecified
+    - libs
   vulnerable: true
 - repo: almalinux_9
   subrepo: AppStream
@@ -1832,6 +1605,22 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: apr
+  binnames:
+    - libapr1
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-6+deb11u2
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
+    - sf@debian.org
+  categories:
+    - libs
+  vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: apr
@@ -1845,6 +1634,20 @@
   maintainers:
     - debian-apache@lists.debian.org
     - sf@debian.org
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: apr
+  binname: apr
+  visiblename: apr
+  version: 1.7.4
+  origversion: 1.7.4-r0
+  status: outdated
+  summary: The Apache Portable Runtime
+  maintainers:
+    - awilfox@adelielinux.org
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/development
@@ -1873,88 +1676,6 @@
   maintainers:
     - debian-apache@lists.debian.org
     - sf@debian.org
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.12
-  origversion: 1.3.12-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.12
-  origversion: 1.3.12-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.12
-  origversion: 1.3.12-3
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.3
-  origversion: 1.3.3-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.9
-  origversion: 1.3.9-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.9
-  origversion: 1.3.9-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.3.2
-  origversion: 1.3.2-1
-  status: legacy
-  vulnerable: true
-- repo: amazon_2
-  srcname: apr
-  visiblename: apr
-  version: 1.6.3
-  origversion: 1.6.3-5.amzn2
-  status: legacy
-  summary: Apache Portable Runtime library
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: aix_osp
-  srcname: apr
-  visiblename: apr
-  version: 1.4.2
-  origversion: 1.4.2-1
-  status: legacy
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: apr
-  binname: apr
-  visiblename: apr
-  version: 1.7.4
-  origversion: 1.7.4-r0
-  status: outdated
-  summary: The Apache Portable Runtime
-  maintainers:
-    - awilfox@adelielinux.org
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -2012,6 +1733,187 @@
   origversion: 1.2.12-1
   status: legacy
   vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.12
+  origversion: 1.3.12-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.12
+  origversion: 1.3.12-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.12
+  origversion: 1.3.12-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.2
+  origversion: 1.3.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.3
+  origversion: 1.3.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.3
+  origversion: 1.3.3-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.9
+  origversion: 1.3.9-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.3.9
+  origversion: 1.3.9-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.2
+  origversion: 1.4.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.2
+  origversion: 1.4.2-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.6
+  origversion: 1.4.6-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.6
+  origversion: 1.4.6-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.5.1
+  origversion: 1.5.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.5.2
+  origversion: 1.5.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.5.2
+  origversion: 1.5.2-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.6.2
+  origversion: 1.6.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.6.3
+  origversion: 1.6.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  vulnerable: true
+- repo: aixtoolbox
+  srcname: apr
+  visiblename: apr
+  version: 1.7.4
+  origversion: 1.7.4-1
+  status: outdated
+  summary: Apache Portable Runtime library
+  licenses:
+    - Apache Software License
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: apr
+  visiblename: apr
+  version: 1.6.3
+  origversion: 1.6.3-12.el8
+  status: outdated
+  summary: Apache Portable Runtime library
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
 - repo: amazon_1
   subrepo: main
   srcname: apr
@@ -2061,6 +1963,54 @@
     - ASL 2.0 and BSD with advertising and ISC and BSD
   categories:
     - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: apr
+  visiblename: apr
+  version: 1.6.3
+  origversion: 1.6.3-5.amzn2
+  status: legacy
+  summary: Apache Portable Runtime library
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-9.amzn2
+  status: legacy
+  summary: Apache Portable Runtime library
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: apr
+  visiblename: apr
+  version: 1.7.2
+  origversion: 1.7.2-1.amzn2.0.1
+  status: outdated
+  summary: Apache Portable Runtime library
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: apr
+  visiblename: apr
+  version: 1.7.2
+  origversion: 1.7.2-1.amzn2
+  status: outdated
+  summary: Apache Portable Runtime library
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: centos_7
   subrepo: os
@@ -2200,6 +2150,13 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: conancenter
+  srcname: apr
+  visiblename: apr
+  version: 1.7.4
+  origversion: null
+  status: legacy
+  vulnerable: true
 - repo: cygwin
   srcname: libapr1
   binname: libapr1
@@ -2254,6 +2211,18 @@
     - sf@debian.org
   categories:
     - libs
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-4.oe1
+  status: outdated
+  summary: Apache Portable Runtime.
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -2428,6 +2397,16 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: pclinuxos
+  srcname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-2pclos2019
+  status: outdated
+  summary: Apache Portable Runtime library
+  categories:
+    - System/Libraries
+  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: apr
@@ -2445,6 +2424,64 @@
     - Apache-2.0 AND (BSD-4-Clause-UC AND ISC AND Zlib AND Caldera-no-preamble)
   categories:
     - Unspecified
+  vulnerable: true
+- repo: gobolinux
+  srcname: APR
+  visiblename: APR
+  version: 1.5.2
+  origversion: null
+  status: outdated
+  summary: Apache Portable Runtime
+  licenses:
+    - Apache License
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-5.oe2003sp4
+  status: outdated
+  summary: Apache Portable Runtime.
+  licenses:
+    - ASL 2.0 and BSD with advertising and ISC and BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: apr
+  binname: apr
+  visiblename: apr
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: apr
+  binname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: apr
+  binname: apr
+  visiblename: apr
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: apr
+  binname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: null
+  status: legacy
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-libs/apr
@@ -2473,40 +2510,6 @@
     - Apache-2.0
   categories:
     - dev-libs
-  vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-4.oe1
-  status: outdated
-  summary: Apache Portable Runtime.
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-5.oe2003sp4
-  status: outdated
-  summary: Apache Portable Runtime.
-  licenses:
-    - ASL 2.0 and BSD with advertising and ISC and BSD
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: openeuler_22_03_lts_sp3
   srcname: apr
@@ -2692,28 +2695,21 @@
   categories:
     - libs
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: apr
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: apr
+  binnames:
+    - libapr1
+    - libapr1-dev
   visiblename: apr
-  version: 1.7.2
-  origversion: null
+  version: 1.7.0
+  origversion: 1.7.0-6+deb11u2
   status: outdated
   maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: apr
-  visiblename: apr
-  version: 1.6.3
-  origversion: 1.6.3-3.3.8
-  status: outdated
-  summary: Apache Portable Runtime (APR) Library
-  licenses:
-    - Apache-2.0
+    - debian-apache@lists.debian.org
+    - sf@debian.org
   categories:
-    - Development/Libraries/C and C++
+    - libs
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -2728,7 +2724,7 @@
   categories:
     - Development/Libraries/C and C++
   vulnerable: true
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: apr
   visiblename: apr
@@ -2747,6 +2743,19 @@
   visiblename: apr
   version: 1.6.3
   origversion: 1.6.3-150000.3.6.1
+  status: outdated
+  summary: Apache Portable Runtime (APR) Library
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Libraries/C and C++
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: apr
+  visiblename: apr
+  version: 1.6.3
+  origversion: 1.6.3-3.3.8
   status: outdated
   summary: Apache Portable Runtime (APR) Library
   licenses:
@@ -2768,22 +2777,6 @@
     - libs
   vulnerable: true
 - repo: pardus_21
-  subrepo: updates/main
-  srcname: apr
-  binnames:
-    - libapr1
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-6+deb11u2
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: pardus_21
   subrepo: main
   srcname: apr
   binnames:
@@ -2792,48 +2785,6 @@
   visiblename: apr
   version: 1.7.0
   origversion: 1.7.0-6+deb11u2
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: pclinuxos
-  srcname: apr
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-2pclos2019
-  status: outdated
-  summary: Apache Portable Runtime library
-  categories:
-    - System/Libraries
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: apr
-  binnames:
-    - libapr1
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-6+deb11u2
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: apr
-  binnames:
-    - libapr1
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.2
-  origversion: 1.7.2-3+deb12u1
   status: outdated
   maintainers:
     - debian-apache@lists.debian.org
@@ -2905,6 +2856,46 @@
     - volkerdi@slackware.com
   vulnerable: true
 - repo: slackware_15_0
+  subrepo: patches
+  binname: apr
+  visiblename: apr
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: apr
+  visiblename: apr
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: apr
+  visiblename: apr
+  version: 1.7.0
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
   subrepo: patches
   binname: apr
   visiblename: apr
@@ -3075,22 +3066,6 @@
     - libs
   vulnerable: true
 - repo: ubuntu_22_04
-  subrepo: jammy/main
-  srcname: apr
-  binnames:
-    - libapr1
-    - libapr1-dev
-  visiblename: apr
-  version: 1.7.0
-  origversion: 1.7.0-8build1
-  status: outdated
-  maintainers:
-    - debian-apache@lists.debian.org
-    - sf@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_22_04
   subrepo: jammy-updates/main
   srcname: apr
   binnames:
@@ -3102,6 +3077,22 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - sf@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: apr
+  binnames:
+    - libapr1
+    - libapr1-dev
+  visiblename: apr
+  version: 1.7.0
+  origversion: 1.7.0-8build1
+  status: outdated
+  maintainers:
+    - debian-apache@lists.debian.org
     - sf@debian.org
   categories:
     - libs
