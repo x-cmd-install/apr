@@ -14,12 +14,12 @@ x install apr
 
 ## Code insight
 
-Total: **129,277** lines of code across **464** files in the top 5 languages.
+Total: **130,022** lines of code across **464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 106,398 | 17,372 | 19,927 | 305 |
-| CHeader | 9,650 | 18,071 | 3,133 | 128 |
+| C | 107,143 | 17,428 | 20,006 | 305 |
+| CHeader | 9,650 | 18,087 | 3,133 | 128 |
 | M4 | 4,109 | 1,236 | 344 | 16 |
 | Autoconf | 3,646 | 1,070 | 678 | 13 |
 | Xml | 2,037 | 0 | 0 | 2 |
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9884
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9891
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 0 | 204 |
-| last60d | 2026-10-31 | 0 | 0 | 3 | 0 | 0 | 253 |
-| 90d | 2026-10-01 | 0 | 0 | 4 | 0 | 0 | 263 |
-| last180d | 2026-07-03 | 0 | 0 | 4 | 0 | 0 | 280 |
-| 360d | 2026-01-04 | 0 | 0 | 5 | 0 | 0 | 324 |
-| last720d | 2025-01-09 | 0 | 0 | 7 | 0 | 0 | 404 |
+| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 0 | 211 |
+| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 0 | 260 |
+| 90d | 2026-10-02 | 0 | 0 | 4 | 0 | 0 | 270 |
+| last180d | 2026-07-04 | 0 | 0 | 4 | 0 | 0 | 287 |
+| 360d | 2026-01-05 | 0 | 0 | 5 | 0 | 0 | 331 |
+| last720d | 2025-01-10 | 0 | 0 | 7 | 0 | 0 | 411 |
 
 ## Distribution status
 
@@ -86,4 +86,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:15:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:19:26Z._
