@@ -14,11 +14,11 @@ x install apr
 
 ## 代码洞察
 
-合计: **130,022** 行代码（覆盖前 5 种语言、共 **464** 个文件）。
+合计: **130,024** 行代码（覆盖前 5 种语言、共 **464** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 107,143 | 17,428 | 20,006 | 305 |
+| C | 107,145 | 17,430 | 20,009 | 305 |
 | CHeader | 9,650 | 18,087 | 3,133 | 128 |
 | M4 | 4,109 | 1,236 | 344 | 16 |
 | Autoconf | 3,646 | 1,070 | 678 | 13 |
@@ -30,8 +30,8 @@ x install apr
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -45,37 +45,18 @@ x install apr
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 21 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 9891
+- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 21 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 9897
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 0 | 211 |
-| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 0 | 260 |
-| 90d | 2026-10-02 | 0 | 0 | 4 | 0 | 0 | 270 |
-| last180d | 2026-07-04 | 0 | 0 | 4 | 0 | 0 | 287 |
-| 360d | 2026-01-05 | 0 | 0 | 5 | 0 | 0 | 331 |
-| last720d | 2025-01-10 | 0 | 0 | 7 | 0 | 0 | 411 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/apr) 上共有 **247** 个发行版报告此项目。**85** 个 ✅ 已是最新上游版本，**111** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.7.6` | ✅ latest |
-| Debian 14 | `1.7.6` | ✅ latest |
-| Debian 13 | `1.7.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.7.6` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.7.2` | ⚠️ outdated |
-| Arch | `1.7.6` | ✅ latest |
-| Homebrew | `1.7.6` | ✅ latest |
-| Fedora rawhide | `1.7.6` | ✅ latest |
-| Nix unstable | `1.7.6` | ✅ latest |
-| Void | `1.7.6` | ✅ latest |
-| Alpine edge | `1.7.6` | ✅ latest |
-| openSUSE Tumbleweed | `1.7.6` | ✅ latest |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 217 |
+| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 266 |
+| 90d | 2026-10-03 | 0 | 0 | 4 | 0 | 0 | 276 |
+| last180d | 2026-07-05 | 0 | 0 | 4 | 0 | 0 | 293 |
+| 360d | 2026-01-06 | 0 | 0 | 5 | 0 | 0 | 337 |
+| last720d | 2025-01-11 | 0 | 0 | 7 | 0 | 0 | 417 |
 
 ## 改进这些数据
 
@@ -86,4 +67,4 @@ apr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:19:27Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:41:20Z._
