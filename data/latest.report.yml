@@ -2,15 +2,15 @@ about:
   description: "Mirror of Apache Portable Runtime"
   license: Apache-2.0
   homepage: 
-  head: 70b04df
+  head: 761047b
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:40:55Z
+  collectedAt: 2027-01-02T07:07:24Z
 timeline:
   created: 2009-03-27
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
@@ -27,73 +27,73 @@ language:
   M4: 169896
   Python: 45242
   Shell: 34650
-  CMake: 27503
+  CMake: 27015
   C++: 15621
   Makefile: 14625
   Awk: 10290
   Perl: 6802
   Dockerfile: 296
   Batchfile: 137
-totalBytes: 6076728
+totalBytes: 6076240
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 1
+    openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 217
+    commit: 218
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 3
     closedIssue: 0
     openIssue: 0
-    commit: 266
+    commit: 267
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 4
     closedIssue: 0
     openIssue: 0
-    commit: 276
+    commit: 277
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 4
     closedIssue: 0
     openIssue: 0
-    commit: 293
+    commit: 294
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 5
     closedIssue: 0
     openIssue: 0
-    commit: 337
+    commit: 338
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 7
     closedIssue: 0
     openIssue: 0
-    commit: 417
+    commit: 418
 total:
   release: 0
   mergedPR: 0
   openPR: 21
   closedIssue: 0
   openIssue: 0
-  commit: 9897
+  commit: 9898
 ---
 path: /home/runner/.x-repo/github.com/apache/apr
-collectedAt: 2027-01-01T07:41:00Z
+collectedAt: 2027-01-02T07:07:28Z
 loc:
   C:
     code: 107145
@@ -126,9 +126,9 @@ loc:
     blanks: 162
     files: 5
   CMake:
-    code: 837
-    comments: 64
-    blanks: 121
+    code: 829
+    comments: 66
+    blanks: 124
     files: 3
   Sh:
     code: 515
@@ -181,9 +181,9 @@ loc:
     blanks: 0
     files: 3
 total:
-  code: 130024
-  comments: 38342
-  blanks: 24722
+  code: 130016
+  comments: 38344
+  blanks: 24725
   files: 499
 ---
 date: "2026-12-28"
