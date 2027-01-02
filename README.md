@@ -14,7 +14,7 @@ x install apr
 
 ## Code insight
 
-Total: **130,024** lines of code across **464** files in the top 5 languages.
+Total: **130,016** lines of code across **464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9897
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9898
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 217 |
-| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 266 |
-| 90d | 2026-10-03 | 0 | 0 | 4 | 0 | 0 | 276 |
-| last180d | 2026-07-05 | 0 | 0 | 4 | 0 | 0 | 293 |
-| 360d | 2026-01-06 | 0 | 0 | 5 | 0 | 0 | 337 |
-| last720d | 2025-01-11 | 0 | 0 | 7 | 0 | 0 | 417 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 218 |
+| last60d | 2026-11-03 | 0 | 0 | 3 | 0 | 0 | 267 |
+| 90d | 2026-10-04 | 0 | 0 | 4 | 0 | 0 | 277 |
+| last180d | 2026-07-06 | 0 | 0 | 4 | 0 | 0 | 294 |
+| 360d | 2026-01-07 | 0 | 0 | 5 | 0 | 0 | 338 |
+| last720d | 2025-01-12 | 0 | 0 | 7 | 0 | 0 | 418 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for apr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:41:20Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:07:48Z._
